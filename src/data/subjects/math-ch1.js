@@ -116,14 +116,15 @@
           { left: '10 + 9', answer: 'ሠ', explanation: '10 + 9 = 19 (አስራ ዘጠኝ)።' },
           { left: '10 + 10', answer: 'ለ', explanation: '10 + 10 = 20 (ሀያ)።' },
           { left: 'ምንም የለም', answer: 'መ', explanation: 'ምንም የለም = 0 (ዜሮ)።' },
-          { left: '9 + 1', answer: 'ሠ', explanation: '9 + 1 = 10።' }
+          { left: '9 + 1', answer: 'ሰ', explanation: '9 + 1 = 10 (አስር)።' }
         ],
         choices: [
           { key: 'ሀ', text: '15 (አስራ አምስት)' },
           { key: 'ለ', text: '20 (ሀያ)' },
           { key: 'ሐ', text: '12 (አስራ ሁለት)' },
           { key: 'መ', text: '0 (ዜሮ)' },
-          { key: 'ሠ', text: '19 (አስራ ዘጠኝ)' }
+          { key: 'ሠ', text: '19 (አስራ ዘጠኝ)' },
+          { key: 'ሰ', text: '10 (አስር)' }
         ]
       },
       fillBlank: [
