@@ -3,7 +3,7 @@
    Cache-first for app shell & data modules so the portal
    works completely offline after first load.
    ========================================================= */
-const CACHE_NAME = 'grade1-pwa-v4';
+const CACHE_NAME = 'grade1-pwa-v5';
 const APP_ASSETS = [
   './',
   './index.html',
@@ -67,7 +67,9 @@ const APP_ASSETS = [
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_ASSETS)).catch(() => {})
+    caches.open(CACHE_NAME).then((cache) =>
+      cache.addAll(APP_ASSETS.map((url) => new Request(url, { cache: 'reload' })))
+    ).catch(() => {})
   );
   self.skipWaiting();
 });
