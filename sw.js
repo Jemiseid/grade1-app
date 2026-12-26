@@ -3,7 +3,7 @@
    Cache-first for app shell & data modules so the portal
    works completely offline after first load.
    ========================================================= */
-const CACHE_NAME = 'grade1-pwa-v2';
+const CACHE_NAME = 'grade1-pwa-v3';
 const APP_ASSETS = [
   './',
   './index.html',
@@ -14,11 +14,55 @@ const APP_ASSETS = [
   './icons/icon-512.svg',
   './src/data/index.js',
   './src/data/subjects/math.js',
+  './src/data/subjects/math-ch1.js',
+  './src/data/subjects/math-ch2.js',
+  './src/data/subjects/math-ch3.js',
+  './src/data/subjects/math-ch4.js',
+  './src/data/subjects/math-ch5.js',
+  './src/data/subjects/math-ch6.js',
+  './src/data/subjects/math-ch7.js',
+  './src/data/subjects/math-ch8.js',
+  './src/data/subjects/math-ch9.js',
+  './src/data/subjects/math-ch10.js',
   './src/data/subjects/english.js',
+  './src/data/subjects/english-u1.js',
+  './src/data/subjects/english-u2.js',
+  './src/data/subjects/english-u3.js',
+  './src/data/subjects/english-u4.js',
+  './src/data/subjects/english-u5.js',
+  './src/data/subjects/english-u6.js',
+  './src/data/subjects/english-u7.js',
+  './src/data/subjects/english-u8.js',
   './src/data/subjects/amharic.js',
+  './src/data/subjects/amharic-ch1.js',
+  './src/data/subjects/amharic-ch2.js',
+  './src/data/subjects/amharic-ch3.js',
+  './src/data/subjects/amharic-ch4.js',
+  './src/data/subjects/amharic-ch5.js',
+  './src/data/subjects/amharic-ch6.js',
+  './src/data/subjects/amharic-ch7.js',
+  './src/data/subjects/amharic-ch8.js',
+  './src/data/subjects/amharic-ch9.js',
+  './src/data/subjects/amharic-ch10.js',
   './src/data/subjects/env_science.js',
+  './src/data/subjects/env_science-ch1.js',
+  './src/data/subjects/env_science-ch2.js',
+  './src/data/subjects/env_science-ch3.js',
+  './src/data/subjects/env_science-ch4.js',
+  './src/data/subjects/env_science-ch5.js',
   './src/data/subjects/hpe.js',
-  './src/data/subjects/arts.js'
+  './src/data/subjects/hpe-ch1.js',
+  './src/data/subjects/hpe-ch2.js',
+  './src/data/subjects/hpe-ch3.js',
+  './src/data/subjects/hpe-ch4.js',
+  './src/data/subjects/hpe-ch5.js',
+  './src/data/subjects/hpe-ch6.js',
+  './src/data/subjects/arts.js',
+  './src/data/subjects/arts-ch1.js',
+  './src/data/subjects/arts-ch2.js',
+  './src/data/subjects/arts-ch3.js',
+  './src/data/subjects/arts-ch4.js',
+  './src/data/subjects/arts-ch5.js'
 ];
 
 self.addEventListener('install', (event) => {
