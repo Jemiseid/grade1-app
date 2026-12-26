@@ -3,7 +3,7 @@
    Cache-first for app shell & data modules so the portal
    works completely offline after first load.
    ========================================================= */
-const CACHE_NAME = 'grade1-pwa-v5';
+const CACHE_NAME = 'grade1-pwa-v6';
 const APP_ASSETS = [
   './',
   './index.html',
@@ -13,6 +13,7 @@ const APP_ASSETS = [
   './icons/icon-192.svg',
   './icons/icon-512.svg',
   './src/data/index.js',
+  './src/update-notice.js',
   './src/data/subjects/math.js',
   './src/data/subjects/math-ch1.js',
   './src/data/subjects/math-ch2.js',
