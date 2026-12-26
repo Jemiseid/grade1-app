@@ -32,6 +32,7 @@
       '  z-index: 110;',
       '}',
       '.update-banner.hidden { display: none !important; }',
+      '.update-banner-text { white-space: nowrap; }',
       '.update-banner-btn {',
       '  border: 0;',
       '  background: #fff;',
